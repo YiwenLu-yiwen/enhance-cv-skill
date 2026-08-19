@@ -1,0 +1,9 @@
+.DS_Store
+.env
+outputs/*
+!outputs/.gitkeep
+completed_job*.csv
+completed_jobs_all.csv
+data/resume.*
+data/career_notes.md
+data/urls.txt

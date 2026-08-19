@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enhance CV"
+  short_description: "Ask once, then tailor applications from verified facts"
+  default_prompt: "Use $enhance-cv to analyze all my job descriptions, ask consolidated evidence questions, and create truthful tailored applications."
